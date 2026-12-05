@@ -7,7 +7,7 @@ MEng Neuroengineering \\ BEng Artificial Intelligence & Neuroscience @ Universit
 
 I'm passionate about building cooler tech and smarter brains. I have 3+ years of experience building technical systems and products across industry, nonprofit and academia, and 4+ years of computational research on human memory and statistical learning, currently under the mentorship of Prof. Michael J. Kahana. I am fascinated by how neurotechnology and AI could expand what humans are capable of learning and creating. In my free time, I enjoy exploring new cities on a bike, creating videos that tell human stories, and reading philosophy.
 
-I believe that every day is meaningful if either I am becoming a better person than I was yesterday, or I am making the world a little better than it was yesterday. I strive towards this goal in everything I do :)
+I believe that life is meaningful if one or both of these are true: I am becoming a better person than I was yesterday, or I am making the world a little better than it was yesterday. I strive towards this goal in everything I do :)
 
 ## Skills
 
